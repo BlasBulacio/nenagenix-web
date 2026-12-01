@@ -1,6 +1,6 @@
 html,
 body {
-  background-color: #000000;
+  background-color: #162624;
   color: #ffffff;
   margin: 0;
   padding: 0;
@@ -14,10 +14,18 @@ body {
   width: 100vw;
   height: 100vh;
   height: 100dvh;
-  background-color: #000000;
+  background-color: #162624;
+  background-image: url("data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAAAQCACdASokADAAPrVKo00nI6MiJzgLaOAWiUAYMgbN0NZAhR0Dq73BrgP1LaPpyvqpz3zB1fWY1qRwvRNfEfQ4cQZSkd47RpWAAP72j2OrAK5ZanWzcBxaaYw1yicqo+EgMeJmb0KfgYPsJCuaUwZKRkKRo1KctZyAghAJ1s5xT7yIDCaV6WiccyjBTy2YbRVZvxS03CNVfpA1DWlzcA+SHHyTizRmAvWgr9jDHwaYJfYmwgp/3N7/LYrS0FnBysBtw+WLRSpKJUjClMY9BLxvhqgh40GUOizGfFCCvrfM8lPUXCclUpBEel+4QoXxG7ZEVQw+FQPQUIoQp5w/s3nBX1oH8UTNqTZk5OX6yeDI/GTIyOSYZxe63TFUSbDu70NpNe5Va9WCiSIUVxQGLafQHxtLLiO34KOGKbEoFpiW3TAA");
+  background-size: cover;
+  background-position: 49% 6%;
+  background-repeat: no-repeat;
   overflow: hidden;
   user-select: none;
   -webkit-user-select: none;
+}
+
+.artwork-picture {
+  display: contents;
 }
 
 .artwork-hero {
