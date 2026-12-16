@@ -4,7 +4,7 @@ const TARGET_YEAR = 2026;
 const TARGET_MONTH_INDEX = 11; // Diciembre (0-indexed)
 const TARGET_DAY = 16;
 const RELEASE_URL =
-  "https://open.spotify.com/intl-es/artist/72uTXCtp7vhZkvYdnoYu6I?si=p3qCGJ0ZSDKy9tpwIzlHaQ";
+  "https://open.spotify.com/intl-es/album/2f30B0E5lQUIil8lhKc2jN?si=fzN6rS_ETBWqY1TJ2mZB1w";
 
 interface TimeRemaining {
   days: string;
